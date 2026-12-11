@@ -460,7 +460,7 @@ cs:calcrete-u
         "playa Lake U"@en ,
         "surficial U"@en ,
         "valley-fill U"@en ;
-    skos:broader <https://linked.data.gov.au/def/gswa-mineralization-type/surficial–groundwater> ;
+    skos:broader <https://linked.data.gov.au/def/gswa-mineralization-type/surficial-groundwater> ;
     skos:definition "Calcrete (U) deposits are supergene uranium accumulations formed by the evaporation and precipitation of U-bearing groundwaters within calcareous soils, valley-fill sediments and calcrete horizons in arid to semi-arid environments. They develop where oxidized, uranyl-bearing groundwaters derived from the weathering of granitic or volcanic source rocks discharge into low-relief drainage systems, playa lakes or paleochannels under high evaporation rates. Uranium is transported as uranyl carbonate complexes and precipitated through evaporation, pH increase or reduction within calcrete, gypsum and clay-rich zones. Host lithologies include calcrete, silcrete, gypcrete and alluvial sand or clay. Structural and geomorphic controls include paleochannel depressions, drainage divides, and shallow aquifers within endorheic basins. Ore styles include disseminated, nodular and concretionary U minerals within calcrete matrices, often forming near-surface sheets or lenses. Ore textures are earthy, nodular or powdery, with U minerals coating carbonate grains. Ore mineralogy includes carnotite, tyuyamunite, autunite and uranophane with calcite, dolomite, gypsum and quartz gangue. Pathfinder elements include U, V, Mo, Se and Ca. Mineralization is supergene and epigenetic, forming under oxidizing conditions at surface to near-surface depths. Examples: Yeelirrie (Western Australia; Chudasama et al., 2018); Buzzard Draw and Sulfur Springs Draw (United States of America; Hall et al., 2019)."@en ;
     skos:inScheme cs: ;
     skos:prefLabel "calcrete (U)"@en ;
@@ -698,7 +698,7 @@ cs:collapse-karst-u
         "collapse-related U"@en ,
         "dissolution breccia U"@en ,
         "karst-hosted U"@en ;
-    skos:broader <https://linked.data.gov.au/def/gswa-mineralization-type/surficial–groundwater> ;
+    skos:broader <https://linked.data.gov.au/def/gswa-mineralization-type/surficial-groundwater> ;
     skos:definition "Collapse/karst (U) deposits are secondary U accumulations formed within karstic cavities, collapse breccias and dissolution zones in carbonate-dominated basins. They develop where oxidized, U-bearing groundwaters infiltrate through permeable collapse structures, brecciated dolostone or limestone, and precipitate U minerals upon encountering reducing conditions, commonly related to organic matter, pyrite or hydrocarbons. These deposits typically occur near the weathering front of basin-margin carbonate successions, where downward-percolating oxidized fluids derived from overlying clastic units encounter reduced karstic environments. Host lithologies include limestone, dolostone, marl and calcareous shale, often affected by brecciation or solution-collapse. Structural and stratigraphic controls include fault-bounded karst systems, collapse pipes and dissolution breccias that localize fluid movement and uranium precipitation. Ore styles include cavity fillings, coatings, disseminations and breccia cements. Ore textures are earthy, botryoidal or massive, with late-stage carbonate or silica cementation. Ore mineralogy includes uraninite, coffinite, autunite, torbernite and phosphuranylite, with calcite, dolomite and baryte gangue. Pathfinder elements include U, P, V, Se, Mo and Cu. Mineralization is supergene to low-temperature hydrothermal, forming at shallow crustal levels (<2 km) from groundwater flow during basin subsidence, uplift or karst evolution. Examples: Hack Canyon breccia pipes (United States of America; Ludwig and Simmons, 1992)."@en ;
     skos:inScheme cs: ;
     skos:prefLabel "collapse/karst (U)"@en ;
@@ -2534,7 +2534,7 @@ cs:organic-rich-u
         "carbonaceous shale-hosted U"@en ,
         "lignite-hosted U"@en ,
         "organic matter-associated U"@en ;
-    skos:broader <https://linked.data.gov.au/def/gswa-mineralization-type/surficial–groundwater> ;
+    skos:broader <https://linked.data.gov.au/def/gswa-mineralization-type/surficial-groundwater> ;
     skos:definition "Organic-rich (U) deposits are stratiform or disseminated U accumulations formed by reduction and precipitation of U from oxidized basinal or meteoric fluids interacting with carbonaceous or bituminous sediments. They develop in fine-grained sedimentary environments such as carbonaceous shale, siltstone, coal, lignite or oil-bearing strata, where organic matter provides both a chemical and physical trap for U. Uranium is transported as uranyl carbonate or sulfate complexes in oxidized groundwaters and precipitated as uraninite, coffinite or pitchblende when reduced by organic matter, pyrite or hydrocarbons. Mineralization may occur syngenetically during early sediment deposition or epigenetically through later fluid migration and redox reactions. Host lithologies include black shale, siltstone, lignite, peat and calcareous mudstone. Structural and stratigraphic controls include permeable horizons, carbonaceous laminae, basin margins and gentle folds that focus groundwater flow. Ore styles include disseminations, nodules, coatings and laminar layers of U minerals aligned with bedding. Ore textures are earthy, laminated or nodular, often associated with pyrite, bitumen or secondary U oxides. Ore mineralogy includes uraninite, coffinite, pitchblende and autunite, with pyrite, bitumen, quartz and calcite gangue. Pathfinder elements include U, C, V, Se, Mo and S. Mineralization is sedimentary to diagenetic, forming under low-temperature (<150 °C), reducing conditions. Examples: Alum Shale Formation (Sweden; Lecomte et al., 2017)."@en ;
     skos:inScheme cs: ;
     skos:prefLabel "organic-rich (U)"@en ;
@@ -4380,7 +4380,7 @@ cs:volcanogenic-u
         "pyroclastic U"@en ,
         "tuffaceous U"@en ,
         "volcanic-hosted U"@en ;
-    skos:broader <https://linked.data.gov.au/def/gswa-mineralization-type/surficial–groundwater> ;
+    skos:broader <https://linked.data.gov.au/def/gswa-mineralization-type/surficial-groundwater> ;
     skos:definition "Volcanogenic (U) deposits are U accumulations hosted by tuffaceous, pyroclastic or volcanogenic sedimentary rocks that have undergone hydrothermal alteration, diagenetic remobilization or supergene enrichment. They form where U derived from volcanic glass, volcanic ash or granitic source rocks is leached by oxidized fluids and precipitated within permeable volcaniclastics or interbedded sediments. Mineralization commonly occurs near volcanic centres, caldera margins or intra-volcanic basins where permeable tuff layers or ash-flow units are intersected by faults or groundwater pathways. Host lithologies include welded tuff, volcanic sandstone, ash-flow tuff and volcanogenic siltstone, often containing zeolite, smectite or silica alteration. Structural and stratigraphic controls include caldera ring faults, permeable ash horizons and reduction barriers such as carbonaceous layers or sulfide-rich zones. Ore styles include disseminations, nodules, impregnations and fracture-fill veins. Ore textures are earthy, nodular and banded, reflecting replacement and late-stage precipitation. Ore mineralogy includes uraninite, pitchblende, coffinite, autunite and torbernite, with quartz, zeolite, kaolinite, montmorillonite and opal gangue. Pathfinder elements include U, Mo, V, Se, As and F. Mineralization is hydrothermal to supergene, forming at low to moderate temperatures (<200 °C) during volcanic or post-volcanic fluid circulation. Examples: Streltsovka caldera U deposits (Russia; Pek et al., 2020)."@en ;
     skos:inScheme cs: ;
     skos:prefLabel "volcanogenic (U)"@en ;
@@ -4408,7 +4408,6 @@ cs:volcanogenic-u
 
 <https://orcid.org/0000-0001-5888-5102>
     a schema:Person ;
-    schema:email ""^^xsd:anyURI ;
     schema:name "0000 0001 5888 5102" ;
 .
 
@@ -4431,7 +4430,6 @@ cs:mafic
 <https://linked.data.gov.au/org/gswa>
     a schema:Organization ;
     schema:name "Gswa" ;
-    schema:url ""^^xsd:anyURI ;
 .
 
 cs:clastic-dominated-zn-pb
@@ -5092,7 +5090,7 @@ cs:surficial-evaporative
     schema:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
 .
 
-<https://linked.data.gov.au/def/gswa-mineralization-type/surficial–groundwater>
+<https://linked.data.gov.au/def/gswa-mineralization-type/surficial-groundwater>
     skos:narrower
         cs:calcrete-u ,
         cs:collapse-karst-u ,
