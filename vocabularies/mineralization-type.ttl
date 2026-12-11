@@ -4408,7 +4408,7 @@ cs:volcanogenic-u
 
 <https://orcid.org/0000-0001-5888-5102>
     a schema:Person ;
-    schema:name "0000 0001 5888 5102" ;
+    schema:name "0000 0001 5888 5102"^^xsd:string ;
 .
 
 cs:mafic
@@ -4429,7 +4429,7 @@ cs:mafic
 
 <https://linked.data.gov.au/org/gswa>
     a schema:Organization ;
-    schema:name "Gswa" ;
+    schema:name "Gswa"^^xsd:string ;
 .
 
 cs:clastic-dominated-zn-pb
