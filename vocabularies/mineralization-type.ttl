@@ -4406,6 +4406,15 @@ cs:volcanogenic-u
     schema:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
 .
 
+<https://orcid.org/0000-0001-5888-5102>
+    a schema:Person ;
+    skos:prefLabel "0000 0001 5888 5102"@en ;
+.
+
+<https://linked.data.gov.au/org/gswa>
+    a schema:Organization ;
+    skos:prefLabel "Gswa"@en ;
+.
 
 
 cs:mafic
@@ -4423,8 +4432,6 @@ cs:mafic
     skos:prefLabel "mafic"@en ;
     schema:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
 .
-
-
 
 cs:clastic-dominated-zn-pb
     a skos:Concept ;
