@@ -20,7 +20,7 @@ stages:
           versionSpec: '3.11'
 
       - bash: |
-          pip install -r requirements.txt
+          pip install -r tests/requirements.txt
         displayName: Install Python dependencies
 
       - bash: |
