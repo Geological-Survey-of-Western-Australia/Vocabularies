@@ -40,7 +40,7 @@ jobs:
 
       - name: Sync vocabularies
         run: |
-          kgm sync manifest.ttl ${{ secrets.database_url }} -u ${{ secrets.database_username }} -p ${{ secrets.database_password }} -t ${{ inputs.request_timeout }} True False True False
+          kgm sync manifest.ttl ${{ secrets.database_url }} -u ${{ secrets.database_username }} -p ${{ secrets.database_password }} -t ${{ inputs.request_timeout }} -a false True False True False
 
       - name: Purge Prez cache
         run: curl -fsSL ${{ secrets.prez_url }}/purge-tbox-cache
