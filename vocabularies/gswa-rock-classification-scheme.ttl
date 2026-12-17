@@ -4365,17 +4365,8 @@ Embry, AF, Klovan, JE 1971, A late Devonian reef tract on northeastern Banks Isl
     skos:notation "mzc"^^:gswa-rock-code ;
     skos:prefLabel "metahydrothermal chert"@en ;
     schema:citation
-        "Adachi"^^xsd:anyURI ,
-        "Hydrothermal chert and associated siliceous rocks from the northern Pacific their geological significance as indication od ocean ridge activity: Sedimentary Geology"^^xsd:anyURI ,
-        "K"^^xsd:anyURI ,
-        "M"^^xsd:anyURI ,
-        "R 1986"^^xsd:anyURI ,
-        "Sugisaki"^^xsd:anyURI ,
-        "Yamamoto"^^xsd:anyURI ,
-        "doi.org/10.1016/0037-0738(86)90075-8."^^xsd:anyURI ,
-        "https://doi.org/10.3390/min12101333"^^xsd:anyURI ,
-        "p. 125-148"^^xsd:anyURI ,
-        "vol. 47(1–2)"^^xsd:anyURI ;
+        "Adachi, M, Yamamoto, K, Sugisaki, R 1986, Hydrothermal chert and associated siliceous rocks from the northern Pacific their geological significance as indication od ocean ridge activity: Sedimentary Geology, vol. 47(1–2), p. 125-148, doi.org/10.1016/0037-0738(86)90075-8." ,
+        "https://doi.org/10.3390/min12101333"^^xsd:anyURI ;
 .
 
 :metakomatiite
@@ -9745,12 +9736,12 @@ Chilingar, GV, Bissell, HJ and Wolf, KH 1967, Chapter 5 Diagenesis of Carbonate 
     schema:citation "https://glossary.americangeosciences.org/term/felsic"^^xsd:anyURI ;
 .
 
-:1 rdfs:label "1" .
+:1.1 rdfs:label "1.1" .
 
 cs:
     a skos:ConceptScheme ;
     reg:status astatus:stable ;
-    owl:versionIRI :1 ;
+    owl:versionIRI :1.1 ;
     skos:definition """Listing of rock types and lithological nomenclature (and related codes) used by the Geological Survey of Western Australia (GSWA) for the dual purpose of recording lithologies during mapping / core logging, and for representing mappable lithostratigraphic/lithotectonic units in the State. Rather than attempting to cover for all existing rock types and lithologies, the GSWA’s scheme and terms in this vocabulary are specifically informed by Western Australian geology; a companion vocabulary covers lithological equivalents for regolith materials. 
 
 Apart from the approach to classification of some volcanic (pyroclastic) rocks, GSWA's lithological nomenclature largely conforms to internationally recognized classifications such as Le Maitre et al. (2005) for plutonic/intrusive rocks and Fettes and Desmons (2007) for metamorphic rocks. Note that: a) GSWA prefers the term intrusive to plutonic, as it carries no inference on depth of emplacement; b) GSWA's rock classification scheme prefers the use of volcanic terminology for any igneous rock formed on or near the Earth's surface, i.e. for those hypabyssal or sub-volcanic rocks such as dykes, sills, and cryptodomes that are demonstrably both spatially and temporally associated with extrusive volcanic rocks; c) some intrusive mafic/ultramafic terminology is allowed for cumulate rocks originating from thick volcanic successions. In the absence of a single unified scheme for sedimentary rocks, multiple sources were considered, and definitions rely heavily on the Glossary of geology (5th edition, revised; Neuendorf et al., 2011). Full references listed under History Note.
@@ -9839,10 +9830,10 @@ MAIN REFERENCES used for compilation:
         ] ;
     schema:creator <https://linked.data.gov.au/org/gswa> ;
     schema:dateCreated "2024-06-28"^^xsd:date ;
-    schema:dateModified "2024-07-12"^^xsd:date ;
+    schema:dateModified "2026-12-17"^^xsd:date ;
     schema:keywords
         themes:geology-mapping ,
         themes:geology-framework ;
     schema:publisher <https://linked.data.gov.au/org/gswa> ;
-    schema:version "1" ;
+    schema:version "1.1" ;
 .

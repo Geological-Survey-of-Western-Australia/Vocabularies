@@ -271,9 +271,7 @@ Thomas, L 2013, Coal Geology, Second Edition: John Wiley & Sons, Ltd, 444p., doi
     skos:inScheme cs: ;
     skos:prefLabel "collection management"@en ;
     schema:citation
-        "F 2018"^^xsd:anyURI ,
-        "Matassa"^^xsd:anyURI ,
-        "Museum Collections Management: Facet publishing"^^xsd:anyURI ,
+        "Matassa, F 2018, Museum Collections Management: Facet publishing" ,
         "https://doi.org/10.29085/9781856048699"^^xsd:anyURI ,
         "https://en.wikipedia.org/wiki/Collections_management"^^xsd:anyURI ;
 .
@@ -3860,11 +3858,11 @@ Allaby, M 2008, A dictionary of Earth sciences, 4th edition: Oxford University P
         "https://glossary.americangeosciences.org/term/geology"^^xsd:anyURI ;
 .
 
-:1 rdfs:label "1" .
+:1.1 rdfs:label "1.1" .
 
 cs:
     a skos:ConceptScheme ;
-    owl:versionIRI :1 ;
+    owl:versionIRI :1.1 ;
     skos:definition "A categorization of disciplines or topics that the broad field of Earth science can be subdivided into, i.e. a listing of the Fields of Research, or subjects, to which a geoscience dataset, publication, observation/activity, or entity pertains. The vocabulary also contains relevant disciplines that intersect with the various Earth science fields, such as biological sciences and built environment and design, as well as entries related to collection and heritage management. Notations included are those from the 2020 ANZSRC listing (see History Note) or in common use in the geoscience community. "@en ;
     skos:hasTopConcept
         :biological-sciences ,
@@ -3893,9 +3891,9 @@ cs:
         ] ;
     schema:creator <https://linked.data.gov.au/org/gswa> ;
     schema:dateCreated "2023-05-15"^^xsd:date ;
-    schema:dateModified "2024-10-23"^^xsd:date ;
+    schema:dateModified "2026-12-17"^^xsd:date ;
     schema:keywords themes:geology-framework ;
     schema:publisher <https://linked.data.gov.au/org/gswa> ;
-    schema:version "1" ;
+    schema:version "1.1" ;
     reg:status astatus:stable ;
 .

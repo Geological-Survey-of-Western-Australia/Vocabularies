@@ -3567,9 +3567,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     skos:notation "API"^^xsd:token ;
     skos:prefLabel "API"@en ;
     skos:topConceptOf <https://linked.data.gov.au/def/uom-geoscience> ;
-    schema:citation
-        "Petroleum%20Institute%20(API)%20units."^^xsd:anyURI ,
-        "https://glossary.slb.com/en/Terms/a/api_unit.aspx#:~:text=The%20unit%20of%20radioactivity%20used"^^xsd:anyURI ;
+    schema:citation "https://glossary.slb.com/en/Terms/a/api_unit.aspx#:~:text=The%20unit%20of%20radioactivity%20used,Petroleum%20Institute%20(API)%20units."^^xsd:anyURI ;
     schema:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
 .
 
@@ -3597,10 +3595,8 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     skos:prefLabel "barrel (US)"@en ;
     skos:topConceptOf <https://linked.data.gov.au/def/uom-geoscience> ;
     schema:citation
-        "-When%20used%20to&text=As%20the%20US%20gallon%20since"^^xsd:anyURI ,
-        "barrel%20is%20exactly%20158.987294928%20litres."^^xsd:anyURI ,
         "http://qudt.org/vocab/unit/BBL_US"^^xsd:anyURI ,
-        "https://en.wikipedia.org/wiki/Barrel_(unit)#:~:text=Accuracy%20when%20converting%20from%20barrel%20to%20cubic%20metre"^^xsd:anyURI ;
+        "https://en.wikipedia.org/wiki/Barrel_(unit)#:~:text=Accuracy%20when%20converting%20from%20barrel%20to%20cubic%20metre,-When%20used%20to&text=As%20the%20US%20gallon%20since,barrel%20is%20exactly%20158.987294928%20litres."^^xsd:anyURI ;
     schema:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
 .
 
@@ -3735,9 +3731,8 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     skos:prefLabel "delta degrees 2 theta"@en ;
     skos:topConceptOf <https://linked.data.gov.au/def/uom-geoscience> ;
     schema:citation
-        "and%20reflected%20beam."^^xsd:anyURI ,
         "https://en.wikipedia.org/wiki/Illite_crystallinity"^^xsd:anyURI ,
-        "https://www.researchgate.net/post/In_XRD_why_is_2-theta_used_instead_of_theta#:~:text=But%20the%202"^^xsd:anyURI ;
+        "https://www.researchgate.net/post/In_XRD_why_is_2-theta_used_instead_of_theta#:~:text=But%20the%202,and%20reflected%20beam."^^xsd:anyURI ;
     schema:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
 .
 
@@ -3802,9 +3797,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     skos:notation "f oz{troy}"^^xsd:token ;
     skos:prefLabel "fine ounce"@en ;
     skos:topConceptOf <https://linked.data.gov.au/def/uom-geoscience> ;
-    schema:citation
-        "https://en.wikipedia.org/wiki/Ounce#:~:text=a%20fine%20ounce%20is%20a"^^xsd:anyURI ,
-        "of%20gold%20to%20alloy%20material)"^^xsd:anyURI ;
+    schema:citation "https://en.wikipedia.org/wiki/Ounce#:~:text=a%20fine%20ounce%20is%20a,of%20gold%20to%20alloy%20material)"^^xsd:anyURI ;
     schema:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
 .
 
@@ -4228,7 +4221,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://linked.data.gov.au/def/uom-geoscience>
     a skos:ConceptScheme ;
-    owl:versionIRI <https://linked.data.gov.au/def/uom-geoscience/1.3> ;
+    owl:versionIRI <https://linked.data.gov.au/def/uom-geoscience/1.4> ;
     skos:definition "A list of units of measurement relevant for geoscience and the administration of statutory submissions from the resource industries. The list is based on the Geological Survey of Queensland (GSQ) Geoscience Profile of the Quantities, Units, Dimensions & Types (QUDT) ontology and vocabularies lists (https://linked.data.gov.au/def/geou and https://www.qudt.org/doc/DOC_VOCAB-UNITS.html - version 2.1.29). QUDT is based largely on the international standard for metric units (International System of Units, or SI) but also includes units from other systems, notably the Centimetre–Gram–Second (CGS or cgs) system of units and most US Customary and British imperial units for length, weight and heat. Wherever applicable, the SI standard is used for conversions between non-SI units (https://www.qudt.org/pages/QUDToverviewPage.html). Commonly used multiples of base units are also included, and the list has been expanded to include units of measurements for time that are relevant to earth sciences; for these, notations follow the recommendations of Norman et al. (2011), available at http://www.dmp.wa.gov.au/Documents/Geological-Survey/Use-and-reporting-of-geochronology.pdf). Some QUDT definitions have been extended, mostly to clarify what the unit is a measure of. Notations are the correct symbol to use for the unit of measurement; common variations of these are indicated as alternate labels, but their use is strongly discouraged. English spelling is preferred over American spelling (e.g. metre, not meter). Other rules and style conventions for spelling units names follow the 2008 Edition of the Guide for International System of Units (SI), NIST Special Publication 811, National Institute of Standards and Technology, US Department of Commerce (https://physics.nist.gov/cuu/pdf/sp811.pdf)."@en ;
     skos:hasTopConcept
         <http://linked.data.gov.au/def/geou/BBLOE> ,
@@ -4549,9 +4542,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         ] ;
     schema:creator <https://linked.data.gov.au/org/gswa> ;
     schema:dateCreated "2023-11-01"^^xsd:date ;
-    schema:dateModified "2025-12-02"^^xsd:date ;
+    schema:dateModified "2026-12-17"^^xsd:date ;
     schema:keywords <https://linked.data.gov.au/def/GSWA-vocabulary-themes/data-acquisition> ;
     schema:publisher <https://linked.data.gov.au/org/gswa> ;
     schema:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
-    schema:version "1.3" ;
+    schema:version "1.4" ;
 .

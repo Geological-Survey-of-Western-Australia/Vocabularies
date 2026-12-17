@@ -243,8 +243,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 :measured-depth
     a skos:Concept ;
     schema:citation
-        "elevation%29%20using%20information%20commonly%20found%20on%20log%20headers."^^xsd:anyURI ,
-        "https://wiki.aapg.org/Depth_and_thickness_conversion#:~:text=Measured%20depth%20%28MD%20measured%20depth%29%2C%20or%20drilled%20to"^^xsd:anyURI ,
+        "https://wiki.aapg.org/Depth_and_thickness_conversion#:~:text=Measured%20depth%20%28MD%20measured%20depth%29%2C%20or%20drilled%20to,elevation%29%20using%20information%20commonly%20found%20on%20log%20headers."^^xsd:anyURI ,
         "https://www.rigworker.com/engineering-4/depth-references.html"^^xsd:anyURI ;
     rdfs:isDefinedBy cs: ;
     skos:altLabel
@@ -290,8 +289,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 :true-vertical-depth
     a skos:Concept ;
     schema:citation
-        "elevation%29%20using%20information%20commonly%20found%20on%20log%20headers."^^xsd:anyURI ,
-        "https://wiki.aapg.org/Depth_and_thickness_conversion#:~:text=Measured%20depth%20%28MD%20measured%20depth%29%2C%20or%20drilled%20to"^^xsd:anyURI ,
+        "https://wiki.aapg.org/Depth_and_thickness_conversion#:~:text=Measured%20depth%20%28MD%20measured%20depth%29%2C%20or%20drilled%20to,elevation%29%20using%20information%20commonly%20found%20on%20log%20headers."^^xsd:anyURI ,
         "https://www.rigworker.com/engineering-4/depth-references.html"^^xsd:anyURI ;
     rdfs:isDefinedBy cs: ;
     skos:altLabel "TVD"@en ;
@@ -364,16 +362,16 @@ https://help.dugeo.com/m/faq/l/167077-height-datums-and-abbreviations""" ;
     skos:prefLabel "true vertical depth subsea"@en ;
 .
 
-:1 rdfs:label "1" .
+:1.1 rdfs:label "1.1" .
 
 cs:
     a skos:ConceptScheme ;
     schema:dateCreated "2023-11-02"^^xsd:date ;
     schema:creator <https://linked.data.gov.au/org/gswa> ;
-    schema:dateModified "2023-11-02"^^xsd:date ;
+    schema:dateModified "2026-12-17"^^xsd:date ;
     schema:publisher <https://linked.data.gov.au/org/gswa> ;
-    owl:versionIRI :1 ;
-    owl:versionInfo "1" ;
+    owl:versionIRI :1.1 ;
+    owl:versionInfo "1.1" ;
     reg:status astatus:stable ;
     skos:definition "This vocabulary covers the common terminology and concepts used in the mineral and energy industries to fully depict the 3D extent of a borehole (i.e. its position in space and the depth reached) or the position of any point along the borehole. The list focuses on the primary and some derived/calculated parameters that are part of reporting for drilling activities, and does include specific processes/procedures related to the acquisition of some of these parameters (e.g. downhole directional survey). The vocabulary does not include colloquial terms used by industry or the various ways of projecting a borehole trace onto different planes (e.g. plan view, longitudinal projection, cross-section). The coordinate and vertical reference systems used to report borehole parameters are described in separate vocabularies (Western Australian coordinate reference systems and Vertical/depth reference systems, respectively). A companion vocabulary (Borehole configuration) covers the qualitative terms used to describe the intended configuration and trajectory of a borehole."@en ;
     skos:hasTopConcept
