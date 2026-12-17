@@ -1469,7 +1469,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://linked.data.gov.au/def/geological-sample-type>
     a skos:ConceptScheme ;
-    owl:versionIRI <https://linked.data.gov.au/def/geological-sample-type/None> ;
+    owl:versionIRI <https://linked.data.gov.au/def/geological-sample-type/1> ;
     skos:definition "The form of a sample, i.e. the visible shape or configuration of a geological material. The listing includes both primary samples and derived specimens, that is primary sources (e.g. drillcore, hand specimen) and items resulting from preparation of those source materials for the purpose of research/analytical work (e.g. thin section, fine powder). Artefacts are also included, but in this vocabulary they specifically refer to man-made objects of cultural or historical interest such as a tool or decoration (i.e. items such as thin sections, mounts, etc. are not regarded as artefacts in this context). Descriptions were compiled trying to avoid reference to the material that comprises the specimen (e.g. rock, fossil) or the sampling method (e.g. drilling), although in practice it is not always possible to completely separate these concepts from the sample type (e.g. rotary sidewall core); in fact many of the concepts for sample type and sample materials are (incorrectly) used interchangeably. "@en ;
     skos:hasTopConcept
         <https://linked.data.gov.au/def/geological-sample-type/acetate-peel> ,
@@ -1516,9 +1516,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         ] ;
     schema:creator <https://linked.data.gov.au/org/gswa> ;
     schema:dateCreated "2025-11-24"^^xsd:date ;
-    schema:dateModified "2025-11-24"^^xsd:date ;
+    schema:dateModified "2026-12-17"^^xsd:date ;
     schema:keywords <https://linked.data.gov.au/def/earthsci-for/earth-sciences> ;
     schema:publisher <https://linked.data.gov.au/org/gswa> ;
     schema:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
-    schema:version "None" ;
+    schema:version "1" ;
 .
