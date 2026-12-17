@@ -1,7 +1,6 @@
 PREFIX : <https://linked.data.gov.au/def/location-method/>
 PREFIX DATAROLES: <https://linked.data.gov.au/def/data-roles/>
 PREFIX cs: <https://linked.data.gov.au/def/location-method>
-PREFIX default1: <https://linked.data.gov.au/deflocation-method/>
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
 PREFIX prov: <http://www.w3.org/ns/prov#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -573,12 +572,6 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     schema:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
 .
 
-<https://linked.data.g​ov.au/org/gswa>
-    a schema:Organization ;
-    schema:name "Gswa" ;
-    schema:url ""^^xsd:anyURI ;
-.
-
 :compass
     a skos:Concept ;
     rdfs:isDefinedBy cs: ;
@@ -712,7 +705,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 cs:
     a skos:ConceptScheme ;
-    owl:versionIRI default1:1.2 ;
+    owl:versionIRI :1.3 ;
     skos:definition "Methods used to spatially locate geological features and exploration, mining and related infrastructure sites. These can be either features directly observed in the field (e.g. site/outcrop descriptions, structural readings, etc.) or obtained from legacy and current documents/datasets (e.g. airphotos, maps, previously published reports, exploration reports, etc.). Each location method has a spatial accuracy that indicates an estimate of the approximate error in the location. Captured geographical locations for geological or mining features are expressed as a set of coordinates (latitude and longitude degrees), with or without an elevation above or below sea level."@en ;
     skos:hasTopConcept
         :100k-topographic-map-mga ,
@@ -748,11 +741,11 @@ Modified 18-12-2025 to align concepts with GDA20 transformation.""" ;
             prov:agent <https://orcid.org/0009-0002-5543-2719> ;
             prov:hadRole DATAROLES:custodian ;
         ] ;
-    schema:creator <https://linked.data.g​ov.au/org/gswa> ;
+    schema:creator <https://linked.data.gov.au/org/gswa> ;
     schema:dateCreated "2022-11-23"^^xsd:date ;
-    schema:dateModified "2025-12-18"^^xsd:date ;
+    schema:dateModified "2026-12-17"^^xsd:date ;
     schema:keywords <https://linked.data.gov.au/def/GSWA-vocabulary-themes/geology-mapping> ;
-    schema:publisher <https://linked.data.g​ov.au/org/gswa> ;
+    schema:publisher <https://linked.data.gov.au/org/gswa> ;
     schema:status <https://linked.data.gov.au/def/reg-statuses/accepted> ;
-    schema:version "1.2" ;
+    schema:version "1.3" ;
 .
