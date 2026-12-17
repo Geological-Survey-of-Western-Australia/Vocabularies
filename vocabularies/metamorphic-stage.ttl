@@ -11,7 +11,7 @@ PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX themes: <https://linked.data.gov.au/def/gswa-vocabulary-themes/>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
-<https://linked.data.gov.au/def/metamorphic-stage/?peak>
+:uncertain-peak
     a skos:Concept ;
     rdfs:isDefinedBy cs: ;
     skos:definition "Typically reserved for use when: a) overprinting or unclear spatial–textural relationships do not allow discernment of whether all or some of the minerals preserved in the rock are indicative of the highest temperature equilibrium mineral assemblage; or b) the possibility of polymetamorphism is likely. This ambiguity arises, for example, when sluggish reaction kinetics in porphyroblastic minerals at low to moderate pressure/temperature metamorphic conditions lead to metastability."@en ;
@@ -20,7 +20,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     skos:topConceptOf cs: ;
 .
 
-<https://linked.data.gov.au/def/metamorphic-stage/?prograde>
+:uncertain-prograde
     a skos:Concept ;
     rdfs:isDefinedBy cs: ;
     skos:definition "The mineral assemblage of the rock is tentatively interpreted to represent a (relict) prograde mineral assemblage. This term is used when metamorphic information is cryptically preserved, e.g. within inclusions in porphyroblastic minerals, or there is ambiguity about polymetamorphism."@en ;
@@ -29,7 +29,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     skos:topConceptOf cs: ;
 .
 
-<https://linked.data.gov.au/def/metamorphic-stage/?retrograde>
+:uncertain-retrograde
     a skos:Concept ;
     rdfs:isDefinedBy cs: ;
     skos:altLabel "?retrogressive"@en ;
@@ -112,23 +112,23 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     skos:topConceptOf cs: ;
 .
 
-:1 rdfs:label "1" .
+:1.1 rdfs:label "1.1" .
 
 cs:
     a skos:ConceptScheme ;
     schema:dateCreated "2023-11-01"^^xsd:date ;
     schema:creator <https://linked.data.gov.au/org/gswa> ;
-    schema:dateModified "2023-11-01"^^xsd:date ;
+    schema:dateModified "2026-12-17"^^xsd:date ;
     schema:publisher <https://linked.data.gov.au/org/gswa> ;
-    owl:versionIRI :1 ;
-    owl:versionInfo "1" ;
+    owl:versionIRI :1.1 ;
+    owl:versionInfo "1.1" ;
     reg:status astatus:stable ;
     skos:definition """Terms used to describe the stage of metamorphism of rocks based on the nature of the change in pressure and temperature conditions to which the rocks are subjected. Definitions are taken or derived from:
 Fettes, D and Desmons, J (eds.) 2007, Metamorphic Rocks: a classification and glossary of terms — Recommendations of the International Union of Geological Sciences Subcommission on the Systematics of Metamorphic Rocks: Cambridge University Press, 244p."""@en ;
     skos:hasTopConcept
-        <https://linked.data.gov.au/def/metamorphic-stage/?peak> ,
-        <https://linked.data.gov.au/def/metamorphic-stage/?prograde> ,
-        <https://linked.data.gov.au/def/metamorphic-stage/?retrograde> ,
+        :uncertain-peak ,
+        :uncertain-prograde ,
+        :uncertain-retrograde ,
         :peak ,
         :prograde ,
         :retrograde ,
