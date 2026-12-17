@@ -41,13 +41,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 :peak
     a skos:Concept ;
-    schema:citation
-        "244p."^^xsd:anyURI ,
-        "Adapted from:"^^xsd:anyURI ,
-        "D and Desmons"^^xsd:anyURI ,
-        "Fettes"^^xsd:anyURI ,
-        "J (eds.) 2007"^^xsd:anyURI ,
-        "Metamorphic Rocks: a classification and glossary of terms — Recommendations of the International Union of Geological Sciences Subcommission on the Systematics of Metamorphic Rocks: Cambridge University Press"^^xsd:anyURI ;
+    schema:citation "Adapted from: Fettes, D and Desmons, J (eds.) 2007, Metamorphic Rocks: a classification and glossary of terms — Recommendations of the International Union of Geological Sciences Subcommission on the Systematics of Metamorphic Rocks: Cambridge University Press, 244p." ;
     rdfs:isDefinedBy cs: ;
     skos:definition "Metamorphic conditions taken to be the thermal maximum reached during a metamorphic cycle or evolution, regardless of the P–T trajectory."@en ;
     skos:inScheme cs: ;
@@ -57,13 +51,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 :prograde
     a skos:Concept ;
-    schema:citation
-        "244p."^^xsd:anyURI ,
-        "Adapted from:"^^xsd:anyURI ,
-        "D and Desmons"^^xsd:anyURI ,
-        "Fettes"^^xsd:anyURI ,
-        "J (eds.) 2007"^^xsd:anyURI ,
-        "Metamorphic Rocks: a classification and glossary of terms — Recommendations of the International Union of Geological Sciences Subcommission on the Systematics of Metamorphic Rocks: Cambridge University Press"^^xsd:anyURI ;
+    schema:citation "Adapted from: Fettes, D and Desmons, J (eds.) 2007, Metamorphic Rocks: a classification and glossary of terms — Recommendations of the International Union of Geological Sciences Subcommission on the Systematics of Metamorphic Rocks: Cambridge University Press, 244p." ;
     rdfs:isDefinedBy cs: ;
     skos:definition "Metamorphism giving rise to the formation of minerals that are typical of a higher metamorphic grade, i.e. higher temperature, than the former mineral assemblage. That is, a sequential increase in metamorphic grade with time (within a single metamorphic event) that is recognizable or inferred in a rock. It is that part of the metamorphic cycle up to the thermal maximum (peak metamorphic conditions)."@en ;
     skos:inScheme cs: ;
@@ -73,13 +61,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 :retrograde
     a skos:Concept ;
-    schema:citation
-        "244p."^^xsd:anyURI ,
-        "Adapted from:"^^xsd:anyURI ,
-        "D and Desmons"^^xsd:anyURI ,
-        "Fettes"^^xsd:anyURI ,
-        "J (eds.) 2007"^^xsd:anyURI ,
-        "Metamorphic Rocks: a classification and glossary of terms — Recommendations of the International Union of Geological Sciences Subcommission on the Systematics of Metamorphic Rocks: Cambridge University Press"^^xsd:anyURI ;
+    schema:citation "Adapted from: Fettes, D and Desmons, J (eds.) 2007, Metamorphic Rocks: a classification and glossary of terms — Recommendations of the International Union of Geological Sciences Subcommission on the Systematics of Metamorphic Rocks: Cambridge University Press, 244p." ;
     rdfs:isDefinedBy cs: ;
     skos:definition "Metamorphism giving rise to the formation of minerals that are typical of a lower grade, i.e. lower temperature, than the former mineral assemblage. That is, a sequential decrease in metamorphic grade with time (within a single metamorphic event) that is recognizable or inferred in a rock. It is that part of the metamorphic cycle after the thermal maximum (or peak metamorphic conditions) has been reached."@en ;
     skos:inScheme cs: ;
@@ -89,13 +71,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 :retrogressive
     a skos:Concept ;
-    schema:citation
-        "244p."^^xsd:anyURI ,
-        "Adapted from:"^^xsd:anyURI ,
-        "D and Desmons"^^xsd:anyURI ,
-        "Fettes"^^xsd:anyURI ,
-        "J (eds.) 2007"^^xsd:anyURI ,
-        "Metamorphic Rocks: a classification and glossary of terms — Recommendations of the International Union of Geological Sciences Subcommission on the Systematics of Metamorphic Rocks: Cambridge University Press"^^xsd:anyURI ;
+    schema:citation "Adapted from: Fettes, D and Desmons, J (eds.) 2007, Metamorphic Rocks: a classification and glossary of terms — Recommendations of the International Union of Geological Sciences Subcommission on the Systematics of Metamorphic Rocks: Cambridge University Press, 244p." ;
     rdfs:isDefinedBy cs: ;
     skos:definition "Metamorphism giving rise to the formation of minerals that are typical of a lower grade, i.e. lower temperature, than the former mineral assemblage. It is distinguished from retrograde metamorphism by the fact that the development of a lower grade mineral assemblage is ascribed to a separate, discrete metamorphic event that takes place at lower temperatures and a later time than the first metamorphic event."@en ;
     skos:inScheme cs: ;
@@ -112,7 +88,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     skos:topConceptOf cs: ;
 .
 
-:1.1 rdfs:label "1.1" .
+:1.2 rdfs:label "1.2" .
 
 cs:
     a skos:ConceptScheme ;
@@ -120,8 +96,8 @@ cs:
     schema:creator <https://linked.data.gov.au/org/gswa> ;
     schema:dateModified "2026-12-17"^^xsd:date ;
     schema:publisher <https://linked.data.gov.au/org/gswa> ;
-    owl:versionIRI :1.1 ;
-    owl:versionInfo "1.1" ;
+    owl:versionIRI :1.2 ;
+    owl:versionInfo "1.2" ;
     reg:status astatus:stable ;
     skos:definition """Terms used to describe the stage of metamorphism of rocks based on the nature of the change in pressure and temperature conditions to which the rocks are subjected. Definitions are taken or derived from:
 Fettes, D and Desmons, J (eds.) 2007, Metamorphic Rocks: a classification and glossary of terms — Recommendations of the International Union of Geological Sciences Subcommission on the Systematics of Metamorphic Rocks: Cambridge University Press, 244p."""@en ;
